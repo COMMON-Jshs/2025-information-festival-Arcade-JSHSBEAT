@@ -1,0 +1,15 @@
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild*/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Oo]bj/
+sysinfo.txt
+
+# FMOD
+**/Build/*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
