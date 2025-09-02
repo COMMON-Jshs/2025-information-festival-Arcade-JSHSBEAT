@@ -1,5 +1,5 @@
-# Created by https://www.toptal.com/developers/gitignore/api/unity,windows,venv
-# Edit at https://www.toptal.com/developers/gitignore?templates=unity,windows,venv
+# Created by https://www.toptal.com/developers/gitignore/api/venv,unity,windows
+# Edit at https://www.toptal.com/developers/gitignore?templates=venv,unity,windows
 
 ### Unity ###
 # This .gitignore file should be placed at the root of your Unity project directory
@@ -113,5 +113,3 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
-
-# End of https://www.toptal.com/developers/gitignore/api/unity,windows,venv
