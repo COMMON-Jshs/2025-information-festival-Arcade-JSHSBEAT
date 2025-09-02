@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 109074505161b04458fe49efb5de4322, type: 3}
+  m_Name: Song_01
+  m_EditorClassIdentifier: 
+  displayName: StrawberryCida
+  artist: 
+  jacket: {fileID: 0}
+  fmodEventPath: "event:/MP_\uB538\uAE30 \uB9DB \uC0AC\uC774\uB2E4"
+  previewStartSec: 15
+  audioClip: {fileID: 0}
+  musicOffsetSec: 0
+  chartAsset: {fileID: 0}
+  chartJson: {fileID: 4900000, guid: 689098ec89f81734b84408850aed16b4, type: 3}
+  streamingChartFileName: 
+  songLengthOverride: 0

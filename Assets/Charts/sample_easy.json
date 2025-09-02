@@ -1,0 +1,10 @@
+{
+  "bpm": 150,
+  "offset_ms": 0,
+  "travel_ms": 900,
+  "notes": [
+    {"time": 1200, "target": "A", "type": "tap"},
+    {"time": 1600, "target": "B", "type": "tap"},
+    {"time": 2000, "target": "A", "type": "hold", "dur": 800}
+  ]
+}
