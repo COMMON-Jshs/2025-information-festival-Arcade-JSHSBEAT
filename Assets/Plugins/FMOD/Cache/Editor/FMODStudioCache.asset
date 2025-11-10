@@ -45,13 +45,42 @@ MonoBehaviour:
   EditorEvents:
   - {fileID: 9103235713446630580}
   - {fileID: -7673395953920784295}
+  - {fileID: 2198616338606843775}
+  - {fileID: 6461589129582238080}
   EditorParameters: []
   MasterBanks:
   - {fileID: 4975566680036626553}
   StringsBanks:
   - {fileID: 5711250517795117435}
-  cacheTime: 638918432073933243
+  cacheTime: 638967669064895013
   cacheVersion: 131632
+--- !u!114 &2198616338606843775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/MP_\uB808\uC774\uCCBC"
+  m_EditorClassIdentifier: 
+  Path: "event:/MP_\uB808\uC774\uCCBC"
+  Guid:
+    Data1: 138871877
+    Data2: 1136917691
+    Data3: 1860405144
+    Data4: 554385150
+  Banks:
+  - {fileID: 4975566680036626553}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 81580
 --- !u!114 &4975566680036626553
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67,7 +96,7 @@ MonoBehaviour:
   Path: Assets/Build/Desktop/Music.bank
   Name: Music
   StudioPath: bank:/Music
-  lastModified: 638918432073914914
+  lastModified: 638967669064879885
   FileSizes: []
   Exists: 1
 --- !u!114 &5711250517795117435
@@ -85,11 +114,38 @@ MonoBehaviour:
   Path: Assets/Build/Desktop/Music.strings.bank
   Name: Music.strings
   StudioPath: bank:/Music.strings
-  lastModified: 638918432073933243
+  lastModified: 638967669064895013
   FileSizes:
   - Name: 
-    Value: 826
+    Value: 920
   Exists: 1
+--- !u!114 &6461589129582238080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/MP_\uC218\uB828\uC758\uC232"
+  m_EditorClassIdentifier: 
+  Path: "event:/MP_\uC218\uB828\uC758\uC232"
+  Guid:
+    Data1: -1916304179
+    Data2: 1143890680
+    Data3: -1639534673
+    Data4: -754409656
+  Banks:
+  - {fileID: 4975566680036626553}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 122331
 --- !u!114 &9103235713446630580
 MonoBehaviour:
   m_ObjectHideFlags: 0

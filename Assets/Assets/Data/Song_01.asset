@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 109074505161b04458fe49efb5de4322, type: 3}
   m_Name: Song_01
   m_EditorClassIdentifier: 
-  displayName: StrawberryCida
-  artist: 
-  jacket: {fileID: 0}
+  displayName: Strawberry Cida
+  artist: EASY
+  jacket: {fileID: 8362247047113648830, guid: 48f39e4023d564c4886473b1c90f6a2c, type: 3}
   fmodEventPath: "event:/MP_\uB538\uAE30 \uB9DB \uC0AC\uC774\uB2E4"
   previewStartSec: 15
   audioClip: {fileID: 0}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 109074505161b04458fe49efb5de4322, type: 3}
+  m_Name: RainDrop
+  m_EditorClassIdentifier: 
+  displayName: Training Forest
+  artist: HARD
+  jacket: {fileID: 8963711330539266401, guid: 9da8737f6a09a29468c18ac4adbf045e, type: 3}
+  fmodEventPath: "event:/MP_\uC218\uB828\uC758\uC232"
+  previewStartSec: 0
+  audioClip: {fileID: 0}
+  musicOffsetSec: 0
+  chartAsset: {fileID: 0}
+  chartJson: {fileID: 4900000, guid: f81b56f8bdf141742babe161978b2e6a, type: 3}
+  streamingChartFileName: 
+  songLengthOverride: 0

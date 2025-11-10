@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 109074505161b04458fe49efb5de4322, type: 3}
   m_Name: Song_02
   m_EditorClassIdentifier: 
-  displayName: Star Crossed
-  artist: 
-  jacket: {fileID: 0}
+  displayName: Falling Star
+  artist: Tutorial
+  jacket: {fileID: 2250490209588596100, guid: 82319f233c5e4174294a784f9350d97a, type: 3}
   fmodEventPath: event:/MP_Star Crossed
   previewStartSec: 15
   audioClip: {fileID: 0}

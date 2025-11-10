@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 109074505161b04458fe49efb5de4322, type: 3}
+  m_Name: LachelnthelliusionCity
+  m_EditorClassIdentifier: 
+  displayName: City of the Dream
+  artist: HARD
+  jacket: {fileID: 9118714151309641099, guid: 2991aacd40f8d7f4fb8be50d4048512c, type: 3}
+  fmodEventPath: "event:/MP_\uB808\uC774\uCCBC"
+  previewStartSec: 0
+  audioClip: {fileID: 0}
+  musicOffsetSec: 0
+  chartAsset: {fileID: 0}
+  chartJson: {fileID: 4900000, guid: a89cd52664f62744082824fcc35739f6, type: 3}
+  streamingChartFileName: 
+  songLengthOverride: 0

@@ -1,8 +1,0 @@
-{ "bpm":150, "offset_ms":0, "travel_ms":900,
-  "notes":[
-    {"time":1200,"target":"L"},
-    {"time":1600,"target":"R"},
-    {"time":2000,"target":"L"},
-    {"time":2400,"target":"R"}
-  ]
-}
